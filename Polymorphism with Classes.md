@@ -26,7 +26,36 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
+```
+class Beans:
+    def type(self):
+        print("Vegetable")
 
+    def color(self):
+        print("Green")
+
+
+class Mango:
+    def type(self):
+        print("Fruit")
+
+    def color(self):
+        print("Yellow")
+
+
+def func(obj):
+    obj.type()
+    obj.color()
+
+
+bean = Beans()
+mango = Mango()
+
+func(bean)
+func(mango)
+```
 ## Output
+<img width="653" height="196" alt="image" src="https://github.com/user-attachments/assets/10b726c7-8c41-4628-bd35-3253605390a0" />
 
 ## Result
+The func() function works with both Beans and Mango objects because each class provides type() and color() methods. This demonstrates polymorphism.
